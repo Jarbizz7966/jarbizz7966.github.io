@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.jarbizz.dev",
+      "sha256_cert_fingerprints": ["3D:07:C0:65:75:40:F7:61:31:D8:B2:AE:23:82:A3:7F:8A:A3:B8:18:5C:38:2A:39:0B:43:3B:DE:FE:5F:82:4F"]
+    }
+  }
+]
